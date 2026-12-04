@@ -13,7 +13,7 @@
 
 ## 2. 邀请信息和当前活动
 
-我的 Maya 邀请链接是：https://paymaya.onelink.me/xYdL/maw0os8s 。我可能从符合条件的成功邀请中获得 Maya 奖励。
+我的 Maya 用户名是 **@lailelele**，邀请链接是：https://paymaya.onelink.me/xYdL/maw0os8s 。我可能从符合条件的成功邀请中获得 Maya 奖励。
 
 Maya 官方 Refer & Earn 页面显示，2026 年 11 月 1 日至 12 月 31 日的活动中，新用户使用有效邀请信息注册、升级账户，并完成符合条件的首次交易，符合资格者可得 ₱50 voucher。指定交易通常有最低金额或类别要求，Maya Savings 入金与其他支付的门槛也可能不同，请在活动页核对完整列表。推荐人奖励取决于活动及当月成功邀请数量，宣传页列出的高额奖励需要达到额外数量门槛。
 
@@ -41,3 +41,4 @@ Maya 官方 Refer & Earn 页面显示，2026 年 11 月 1 日至 12 月 31 日�
 - [Maya 官方虚拟卡说明](https://www.maya.ph/pay-maya-card)
 - [Maya 账户升级帮助](https://support.maya.ph/s/article/Upgrading-your-account)
 - [Maya Refer & Earn 活动条款](https://www.maya.ph/refer)
+
