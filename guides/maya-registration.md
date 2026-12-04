@@ -1,44 +1,55 @@
-# Maya 开户：菲律宾手机号、护照验证与虚拟卡
+# 菲律宾 Maya 开户：手机号、护照实名和虚拟卡
 
-![Maya 开户封面](../images/maya-wallet-cover.png)
+![菲律宾 Maya 开户教程封面](../images/maya-cover.jpg)
 
-这篇接着 DITO 手机号教程，整理 Maya 从注册钱包到申请虚拟卡的步骤。准备能收短信的菲律宾手机号、本人护照和真实居住资料。Maya 的注册及身份审核要求可能因账户和 App 版本而异，按你页面显示操作。
+上一篇讲了 DITO 手机号，这篇接着走 Maya。从手机号码收码、开 Basic Account，到护照实名和申请虚拟卡，我按实际页面顺序写一遍。手上有能收短信的菲律宾号码，也可以直接用。
 
-## 1. 注册 Maya 钱包
+## 一、先把钱包注册出来
 
-1. 打开 Maya，点 **Start an account**。
-2. 姓名按护照英文资料页填写。**Given Names** 填名，**Surname** 填姓。没有合法中间名时，勾选 **I have no legal middle name**。
-3. 生日按输入框显示的顺序选择，避免把月和日填反。手机号框如果已经带 **+63**，后面按提示填写本地号码。
-4. 设置密码并提交短信验证码。验证码只在 Maya App 输入。看到 **Basic Account**，表示钱包注册完成，身份升级还没完成。
+![Maya 手机钱包开户教程配图](../images/maya-step-1.jpg)
 
-## 2. 邀请信息和当前活动
+1. 打开 Maya，点 **Start an account**。姓名照护照英文资料页填写，**Given Names** 填名，**Surname** 填姓。护照上两段名字都属于 given names 时，按证件和表单指引填写。没有合法中间名时，勾选 **I have no legal middle name**。
+2. 生日按输入框显示的顺序选择，别把月日填反。
+3. 手机号框如果已经带 **+63**，按页面提示填号码剩余部分，别重复输入国家代码。
+4. 设置密码，收取短信验证码并提交。看到 **Basic Account**，基础钱包注册就完成了，下一步还需要身份审核。
 
-我的 Maya 用户名是 **@lailelele**，邀请链接是：https://paymaya.onelink.me/xYdL/maw0os8s 。我可能从符合条件的成功邀请中获得 Maya 奖励。
+## 二、邀请链接和奖励
 
-Maya 官方 Refer & Earn 页面显示，2026 年 11 月 1 日至 12 月 31 日的活动中，新用户使用有效邀请信息注册、升级账户，并完成符合条件的首次交易，符合资格者可得 ₱50 voucher。指定交易通常有最低金额或类别要求，Maya Savings 入金与其他支付的门槛也可能不同，请在活动页核对完整列表。推荐人奖励取决于活动及当月成功邀请数量，宣传页列出的高额奖励需要达到额外数量门槛。
+不用邀请链接也能正常注册。我的 Maya 用户名是 **@lailelele**，邀请入口和链接放在[仓库首页](../README.md#邀请链接与奖励说明)。我可能从符合条件的成功邀请中获得 Maya 奖励。活动奖励要按 Maya App 当前显示的条件完成，注册、升级或首笔交易都不等于必定获奖。
 
-不通过我的链接也可以正常注册。若想参加活动，注册时按 App 提示提交邀请用户名或代码，并确认页面显示的活动资格和截止日期。活动结束或资格不符合时，不要把奖励当作必得金额。官方活动条款：[Maya Refer & Earn](https://www.maya.ph/refer)。
+## 三、用护照申请账户升级
 
-## 3. 用中国护照申请账户升级
+![Maya 护照认证流程配图](../images/maya-step-2.jpg)
 
-1. 首页点 **Verify now**。已经进首页时，从个人资料页选择 **Upgrade Your Account**。
-2. 在证件列表找 **Not a Filipino citizen? Use a different ID**，再选 **Foreign Passport**。
-3. 护照资料页平铺拍摄，确保护照边缘、照片、文字和底部机读码清楚完整。按页面提示完成人脸自拍。
-4. 核对英文姓名、生日和国籍。职业、资金来源和居住地址都按实际情况填写。
-5. 提交后到 **Check Status** 看审核进度。要求补材料时，按清单上传。如果外国护照账户需要哪类地址或签证材料不明确，可在 Maya 个人页点 **Get help** 向客服确认。
+1. 首页点 **Verify now**，或从个人页进入 **Upgrade Your Account**。
+2. 在证件选项里找 **Not a Filipino citizen? Use a different ID**，再选 **Foreign Passport**。
+3. 把护照资料页四角、照片、文字和底部机读码拍完整，避开反光。按提示完成人脸自拍。
+4. 核对姓名、生日和国籍。职业、资金来源和地址按实际情况填写。
+5. 如果页面要求补交签证、居留或地址材料，按清单提交。之后到 **Check Status** 查看审核进度。显示 **Upgraded Account** 后再继续申请虚拟卡。
 
-看到 **Upgraded Account** 后，再申请虚拟卡。审核结果和所需材料以 Maya 针对账户显示的要求为准。
+![Maya 开户步骤配图](../images/maya-step-3.jpg)
 
-## 4. 申请 Maya 虚拟卡
+## 四、申请 Maya 虚拟卡
 
-1. 账户升级后，在首页找到 **Cards**。先确认虚拟卡申请条件和钱包余额要求。Maya 官网目前说明，升级账户并保持至少 ₱100 钱包余额，可免费取得虚拟卡。
-2. 进入 **Cards → Wallet Cards → Activate Now → Get a virtual card**，按提示完成开通。
-3. 回到 Cards 查看卡片资料。卡号、有效期和 CVV 只自己保存，不要发给别人或贴在公开帖子里。
-4. 网上付款使用虚拟卡时，先确认钱包余额、支付金额、币种转换和交易对象，再在商户结账页填写卡片资料。
+![Maya 钱包与虚拟卡配图](../images/maya-step-4.jpg)
+
+1. 先在 **Wallet → Cash In** 选择适合自己的入金方式，核对手续费和限额。到账后确认钱包余额。
+2. 进入 **Cards → Wallet Cards**，找 **Activate Now** 或 **Get a virtual card**，按页面提示开通。
+3. Maya 官网说明，升级账户并在钱包保有至少 ₱100，可免费取得虚拟卡。申请要求以 App 当前显示为准。
+4. 开通后查看卡号、有效期和 CVV。卡片资料、短信验证码只自己保管，不要发给别人。
+
+![Maya 卡片设置配图](../images/maya-step-5.jpg)
+
+## 五、Savings 单独核对资格
+
+![Maya 账户后续设置配图](../images/maya-step-6.jpg)
+
+Wallet、Upgraded Account 和 Maya Savings 是不同的账户功能。需要开通 Savings 时，从 App 首页进入 **Savings**，按本人真实国籍、居住地和身份资料填写。选项与实际情况不符时，先向 Maya 客服确认资格和所需材料。
+
+我已经用 Maya 续费过 ChatGPT，付款步骤另见[这篇教程](maya-chatgpt-payment.md)。
 
 ### 官方参考
 
-- [Maya 官方虚拟卡说明](https://www.maya.ph/pay-maya-card)
 - [Maya 账户升级帮助](https://support.maya.ph/s/article/Upgrading-your-account)
+- [Maya 虚拟卡说明](https://www.maya.ph/pay-maya-card)
 - [Maya Refer & Earn 活动条款](https://www.maya.ph/refer)
-
